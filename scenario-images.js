@@ -1,5 +1,5 @@
 // 每題完整情境圖：電腦 1200×1600；手機 1800×700。
-// 第 1～6 題 WebP 及首頁主圖實際位於 assets/。
+// 第 1～8 題 Webp 及首頁主圖實際位於 assets/。
 // 第 7～32 題原 SVG 仍位於 assets/scenarios/。
 // 下次替換圖片時，同步調整對應題目的路徑及網址中的版本號。
 window.CHB_SCENARIO_IMAGES = {
