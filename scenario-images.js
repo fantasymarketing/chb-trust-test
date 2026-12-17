@@ -1,6 +1,6 @@
 // 每題完整情境圖：電腦 1200×1600；手機 1800×700。
-// 第 1～6 題 WebP 及首頁主圖實際位於 assets/。
-// 第 7～32 題原 SVG 仍位於 assets/scenarios/。
+// 第 1～8 題 Webp 及首頁主圖實際位於 assets/。
+// 第 9～32 題原 SVG 仍位於 assets/scenarios/。
 // 下次替換圖片時，同步調整對應題目的路徑及網址中的版本號。
 window.CHB_SCENARIO_IMAGES = {
   q1: { desktop: 'assets/01-desktop.webp?v=20261217-path4', mobile: 'assets/01-mobile.webp?v=20261217-path4' },
@@ -9,8 +9,8 @@ window.CHB_SCENARIO_IMAGES = {
   q4: { desktop: 'assets/04-desktop.webp?v=20261217-path4', mobile: 'assets/04-mobile.webp?v=20261217-path4' },
   q5: { desktop: 'assets/05-desktop.webp?v=20261217-path4', mobile: 'assets/05-mobile.webp?v=20261217-path4' },
   q6: { desktop: 'assets/06-desktop.webp?v=20261217-path4', mobile: 'assets/06-mobile.webp?v=20261217-path4' },
-  q7: { desktop: 'assets/scenarios/07-desktop.svg', mobile: 'assets/scenarios/07-mobile.svg' },
-  q8: { desktop: 'assets/scenarios/08-desktop.svg', mobile: 'assets/scenarios/08-mobile.svg' },
+  q7: { desktop: 'assets/07-desktop.webp?v=20261217-path4', mobile: 'assets/06-mobile.webp?v=20261217-path4' },
+  q8: { desktop: 'assets/08-desktop.webp?v=20261217-path4', mobile: 'assets/06-mobile.webp?v=20261217-path4' },
   q9: { desktop: 'assets/scenarios/09-desktop.svg', mobile: 'assets/scenarios/09-mobile.svg' },
   q10: { desktop: 'assets/scenarios/10-desktop.svg', mobile: 'assets/scenarios/10-mobile.svg' },
   q11: { desktop: 'assets/scenarios/11-desktop.svg', mobile: 'assets/scenarios/11-mobile.svg' },
