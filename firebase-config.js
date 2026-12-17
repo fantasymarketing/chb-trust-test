@@ -1,9 +1,9 @@
-// Public Firebase web configuration; never place service-account keys here.
 window.CHB_FIREBASE_CONFIG = {
-                        apiKey: "AIzaSyBjFnhahiykXrsqzRmBzVzLhkzlybWggto",
-                        authDomain: "family-financial-wellness.firebaseapp.com",
-                        projectId: "family-financial-wellness",
-                        storageBucket: "family-financial-wellness.firebasestorage.app",
-                        messagingSenderId: "772213249947",
-                        appId: "1:772213249947:web:94dfcf66ddafb16824f33e"
-                    };
+  apiKey: "AIzaSyCARN3IPQavU3Zd-lK5ttaIRyY__sFvUXg",
+  authDomain: "financial-health-fbcef.firebaseapp.com",
+  projectId: "financial-health-fbcef",
+  storageBucket: "financial-health-fbcef.firebasestorage.app",
+  messagingSenderId: "28379826145",
+  appId: "1:28379826145:web:3940b1dcd1996732c334a0",
+  measurementId: "G-KTCQNWGVM7"
+};
