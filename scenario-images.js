@@ -1,13 +1,14 @@
 // 每題完整情境圖：電腦 1200×1600；手機 1800×700。
-// 第 1～6 題已改為 WebP，第 7～32 題保留原 SVG。
+// 第 1～6 題 WebP 及首頁主圖實際位於 assets/。
+// 第 7～32 題原 SVG 仍位於 assets/scenarios/。
 // 下次替換圖片時，同步調整對應題目的路徑及網址中的版本號。
 window.CHB_SCENARIO_IMAGES = {
-  q1: { desktop: 'assets/scenarios/01-desktop.webp?v=20261217-scenes1', mobile: 'assets/scenarios/01-mobile.webp?v=20261217-scenes1' },
-  q2: { desktop: 'assets/scenarios/02-desktop.webp?v=20261217-scenes1', mobile: 'assets/scenarios/02-mobile.webp?v=20261217-scenes1' },
-  q3: { desktop: 'assets/scenarios/03-desktop.webp?v=20261217-scenes1', mobile: 'assets/scenarios/03-mobile.webp?v=20261217-scenes1' },
-  q4: { desktop: 'assets/scenarios/04-desktop.webp?v=20261217-scenes1', mobile: 'assets/scenarios/04-mobile.webp?v=20261217-scenes1' },
-  q5: { desktop: 'assets/scenarios/05-desktop.webp?v=20261217-scenes1', mobile: 'assets/scenarios/05-mobile.webp?v=20261217-scenes1' },
-  q6: { desktop: 'assets/scenarios/06-desktop.webp?v=20261217-scenes1', mobile: 'assets/scenarios/06-mobile.webp?v=20261217-scenes1' },
+  q1: { desktop: 'assets/01-desktop.webp?v=20261217-path4', mobile: 'assets/01-mobile.webp?v=20261217-path4' },
+  q2: { desktop: 'assets/02-desktop.webp?v=20261217-path4', mobile: 'assets/02-mobile.webp?v=20261217-path4' },
+  q3: { desktop: 'assets/03-desktop.webp?v=20261217-path4', mobile: 'assets/03-mobile.webp?v=20261217-path4' },
+  q4: { desktop: 'assets/04-desktop.webp?v=20261217-path4', mobile: 'assets/04-mobile.webp?v=20261217-path4' },
+  q5: { desktop: 'assets/05-desktop.webp?v=20261217-path4', mobile: 'assets/05-mobile.webp?v=20261217-path4' },
+  q6: { desktop: 'assets/06-desktop.webp?v=20261217-path4', mobile: 'assets/06-mobile.webp?v=20261217-path4' },
   q7: { desktop: 'assets/scenarios/07-desktop.svg', mobile: 'assets/scenarios/07-mobile.svg' },
   q8: { desktop: 'assets/scenarios/08-desktop.svg', mobile: 'assets/scenarios/08-mobile.svg' },
   q9: { desktop: 'assets/scenarios/09-desktop.svg', mobile: 'assets/scenarios/09-mobile.svg' },
@@ -38,6 +39,6 @@ window.CHB_SCENARIO_IMAGES = {
 
 // 健檢首頁主圖：電腦橫式、手機直式。圖片保留原始比例。
 window.CHB_SCENARIO_INTRO = {
-  desktop: 'assets/scenarios/quest-0.webp?v=20261217-scenes1',
-  mobile: 'assets/scenarios/questmobile-0.webp?v=20261217-scenes1'
+  desktop: 'assets/quest-0.webp?v=20261217-path4',
+  mobile: 'assets/questmobile-0.webp?v=20261217-path4'
 };
