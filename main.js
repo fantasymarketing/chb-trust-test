@@ -23,3 +23,40 @@ let ticking=false;function syncNavigation(){
 function scheduleSync(){if(!ticking){requestAnimationFrame(syncNavigation);ticking=true}}
 window.addEventListener('scroll',scheduleSync,{passive:true});window.addEventListener('resize',scheduleSync);new ResizeObserver(scheduleSync).observe(document.body);syncNavigation();
 document.querySelectorAll('.nav-book span').forEach(x=>x.remove());
+
+// Fit the start screen without changing the question or result screen layouts.
+const checkupSection=document.getElementById('checkup');
+function fitCheckupIntroduction(){
+ const intro=checkupSection.querySelector('.wellness-intro');
+ checkupSection.classList.toggle('is-checkup-intro',Boolean(intro));
+ if(!intro){checkupSection.style.removeProperty('--checkup-intro-max-width');return}
+ const mobile=window.matchMedia('(max-width:767px)').matches;
+ const viewportHeight=Math.min(window.innerHeight,window.visualViewport?.height||window.innerHeight);
+ const headerBottom=document.querySelector('.site-header').getBoundingClientRect().bottom;
+ const anchorInset=Math.max(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0,headerBottom+8);
+ const bottomInset=mobile?nav.getBoundingClientRect().height:0;
+ const otherContentHeight=checkupSection.getBoundingClientRect().height-intro.getBoundingClientRect().height;
+ const availableHeight=Math.max(0,viewportHeight-anchorInset-bottomInset-otherContentHeight-12);
+ const picture=intro.querySelector(mobile?'source[media]':'img');
+ const ratio=Number(picture?.getAttribute('width'))/Number(picture?.getAttribute('height'))||(mobile?620/824:1314/518);
+ const maxWidth=`${Math.floor(availableHeight*ratio)}px`;
+ if(checkupSection.style.getPropertyValue('--checkup-intro-max-width')!==maxWidth){
+  checkupSection.style.setProperty('--checkup-intro-max-width',maxWidth);
+ }
+}
+let introFitPending=false;
+function scheduleIntroFit(){
+ if(introFitPending)return;
+ introFitPending=true;
+ requestAnimationFrame(()=>{introFitPending=false;fitCheckupIntroduction()});
+}
+new MutationObserver(scheduleIntroFit).observe(document.getElementById('assessment-root'),{childList:true,subtree:true});
+new ResizeObserver(scheduleIntroFit).observe(checkupSection);
+window.addEventListener('resize',scheduleIntroFit,{passive:true});
+window.visualViewport?.addEventListener('resize',scheduleIntroFit,{passive:true});
+document.fonts?.ready.then(scheduleIntroFit);
+document.querySelectorAll('a[href="#checkup"]').forEach(link=>link.addEventListener('click',()=>{
+ fitCheckupIntroduction();
+}));
+fitCheckupIntroduction();
+
