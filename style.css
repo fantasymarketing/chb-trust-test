@@ -39,3 +39,11 @@
 .wellness-intro-start{position:absolute;left:73.4%;bottom:12%;width:20.5%;height:18.5%;display:flex;align-items:center;justify-content:center;padding:0 .35em;border:2px solid #efa412;border-radius:clamp(16px,2.5vw,36px);border-radius:2.6cqw;background:linear-gradient(180deg,#fff6aa 0%,#ffdc35 20%,#ffca05 77%,#f4a70c 100%);color:#111;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;font-size:clamp(16px,2.6vw,38px);font-size:clamp(16px,3cqw,38px);font-weight:900;line-height:1.1;letter-spacing:.12em;text-indent:.12em;white-space:nowrap;box-shadow:inset 0 3px 0 #fff9ce,0 4px 0 #ce8414,0 6px 12px #8d4e2233;cursor:pointer;touch-action:manipulation;transition:filter .15s}
 .wellness-intro-start:hover{filter:brightness(1.05)}.wellness-intro-start:focus-visible{outline:3px solid #2f231b;outline-offset:5px}.wellness-intro-start:active{filter:brightness(.97)}
 @media(max-width:767px){.wellness-intro{width:min(620px,calc(100% - 40px));border-radius:12px}.wellness-intro-start{left:26.1%;bottom:4.5%;width:48.5%;height:12.7%;border-radius:6.5cqw;font-size:clamp(18px,5vw,38px);font-size:clamp(18px,6cqw,38px);min-height:44px}}
+
+/* Header and mobile navigation colour; alpha applies only to the dock background. */
+:root{--chb-header-yellow:#FFE676}
+.site-header{background:var(--chb-header-yellow)}
+.mobile-nav img{object-fit:contain}
+.result-line-float{position:fixed;right:20px;right:max(16px,env(safe-area-inset-right,0px));bottom:24px;bottom:max(24px,env(safe-area-inset-bottom,0px));z-index:80;width:58px;height:58px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#06C755;color:#fff;box-shadow:0 5px 18px #16482b33;text-decoration:none;line-height:1;transition:transform .15s}
+.result-line-float i{font-size:40px;line-height:1}.result-line-float:hover{transform:translateY(-2px)}.result-line-float:focus-visible{outline:3px solid #244f29;outline-offset:4px}
+@media(max-width:767px){.mobile-nav,.mobile-nav.docked{background:rgba(255,230,118,.3)}.result-services-grid>.result-personal-service{order:-1}.result-line-float{width:52px;height:52px;bottom:calc(96px + env(safe-area-inset-bottom,0px))}.result-line-float i{font-size:36px}}
