@@ -47,3 +47,6 @@
 .result-line-float{position:fixed;right:20px;right:max(16px,env(safe-area-inset-right,0px));bottom:24px;bottom:max(24px,env(safe-area-inset-bottom,0px));z-index:80;width:58px;height:58px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#06C755;color:#fff;box-shadow:0 5px 18px #16482b33;text-decoration:none;line-height:1;transition:transform .15s}
 .result-line-float i{font-size:40px;line-height:1}.result-line-float:hover{transform:translateY(-2px)}.result-line-float:focus-visible{outline:3px solid #244f29;outline-offset:4px}
 @media(max-width:767px){.mobile-nav,.mobile-nav.docked{background:rgba(255,230,118,.3)}.result-services-grid>.result-personal-service{order:-1}.result-line-float{width:52px;height:52px;bottom:calc(96px + env(safe-area-inset-bottom,0px))}.result-line-float i{font-size:36px}}
+
+/* Portrait Hero image only; keep title, badge layers and animation declarations intact. */
+@media(max-width:767px){.hero-room{width:100%;left:0;max-width:none;object-fit:cover;object-position:50% center}}
